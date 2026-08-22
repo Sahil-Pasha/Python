@@ -1,0 +1,3 @@
+import farhan
+
+farhan.welcome()
